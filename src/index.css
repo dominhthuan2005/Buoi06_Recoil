@@ -1,0 +1,14 @@
+.app {
+  height: 100vh;
+  transition: 0.3s;
+}
+
+.app.light {
+  background: white;
+  color: black;
+}
+
+.app.dark {
+  background: #111;
+  color: white;
+}
